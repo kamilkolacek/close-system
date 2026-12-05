@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # push_to_github.sh — Stage and push reconciliation agent changes to GitHub.
-# Repo: https://github.com/t4hdqm4ckx-cell/close-system
+# Repo: https://github.com/kamilkolacek/close-system
 # Branch: main
 #
 # Usage:
@@ -9,7 +9,7 @@
 
 set -euo pipefail
 
-REMOTE_URL="https://github.com/t4hdqm4ckx-cell/close-system.git"
+REMOTE_URL="https://github.com/kamilkolacek/close-system.git"
 BRANCH="main"
 FILES=(
     "config.py"
@@ -85,4 +85,4 @@ echo ">>> Pushing to origin/$BRANCH..."
 git push origin "$BRANCH"
 
 echo ""
-echo "✓ Done. View at: https://github.com/t4hdqm4ckx-cell/close-system"
+echo "✓ Done. View at: https://github.com/kamilkolacek/close-system"
