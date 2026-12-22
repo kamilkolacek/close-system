@@ -138,7 +138,7 @@ close-system/
 
 ```bash
 # Clone and open in Claude Code
-git clone https://github.com/[your-username]/close-system.git
+git clone https://github.com/kamilkolacek/close-system.git
 cd close-system
 claude
 ```
