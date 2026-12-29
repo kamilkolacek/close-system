@@ -8,7 +8,9 @@ Built on Anthropic's Claude as a consulting portfolio piece demonstrating AI-ass
 
 ## Media
 
-🎬 **[Watch the 60-second overview video](media/Close%20System%20Overview%20Video.mp4)**: the five agents working through the synthetic November 2026 close for Lumina Streaming Co., from the close calendar and bank rec to JE review, flux commentary, the close package and human sign-off. 1080p MP4 with an original score.
+🎬 **[Watch the narrated step-by-step video](media/Close%20System%20Step-by-Step%20Video.mp4)** (2 min 10 s): one November 2026 close for Lumina Streaming Co., followed from the BD1 calendar hand-off through the bank rec, intercompany and accrual review, JE review, flux, the close package and human sign-off. Narrated with an open-source Kokoro voice (Apache 2.0), with subtitles and a quiet original music bed. The screens are generic mock-ups of the repo's synthetic sample data.
+
+🎬 **[Watch the 60-second overview video](media/Close%20System%20Overview%20Video.mp4)**: the five agents working through the same close, with an original score and no narration. 1080p MP4.
 
 ---
 
@@ -131,7 +133,8 @@ close-system/
 │   └── synthetic/
 │       └── lumina_close_dataset.xlsx # 10-sheet demo dataset, 6 embedded findings
 ├── media/
-│   └── Close System Overview Video.mp4  # 60-second overview video
+│   ├── Close System Overview Video.mp4      # 60-second overview video
+│   └── Close System Step-by-Step Video.mp4  # 2-minute narrated step-by-step video
 ├── close-cycles/
 │   └── 2026-11/                     # November 2026 reference close
 │       ├── 02-reconciliations/      # Bank rec workpaper + memo (reference outputs)
