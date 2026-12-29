@@ -9,6 +9,9 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- `media/Close System Overview Video.mp4`: 60-second overview video of the five agents on the synthetic November 2026 close, with a Media section in the README linking to it
+
 ---
 
 ## [0.3.0] — 2026-05-25
