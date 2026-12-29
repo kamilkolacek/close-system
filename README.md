@@ -6,6 +6,12 @@ Built on Anthropic's Claude as a consulting portfolio piece demonstrating AI-ass
 
 ---
 
+## Media
+
+🎬 **[Watch the 60-second overview video](media/Close%20System%20Overview%20Video.mp4)**: the five agents working through the synthetic November 2026 close for Lumina Streaming Co., from the close calendar and bank rec to JE review, flux commentary, the close package and human sign-off. 1080p MP4 with an original score.
+
+---
+
 ## The problem
 
 Most Controllers spend BD1–BD2 on process setup and BD3–BD5 firefighting — chasing reconciling items, tracking down JE backup, and writing variance commentary that took four hours and nobody reads. The close is reactive by default.
@@ -124,6 +130,8 @@ close-system/
 ├── data/
 │   └── synthetic/
 │       └── lumina_close_dataset.xlsx # 10-sheet demo dataset, 6 embedded findings
+├── media/
+│   └── Close System Overview Video.mp4  # 60-second overview video
 ├── close-cycles/
 │   └── 2026-11/                     # November 2026 reference close
 │       ├── 02-reconciliations/      # Bank rec workpaper + memo (reference outputs)
