@@ -40,7 +40,7 @@ Two to three pages maximum. No tables of numbers — those belong in the KPI das
 Revenue, gross margin, and operating income — actual vs. budget and vs. prior period. Three numbers, plain English. No more than five sentences. This paragraph should stand alone as a summary for someone who reads only this far.
 
 Example:
-> November revenue of $152M was $4M favorable to budget and $5M ahead of October, driven by stronger-than-expected advertising performance and subscription growth in the US segment. Gross margin of 70% was in line with budget. Operating income of $46M was $2M favorable to budget, partially offset by performance marketing overages in the US.
+> November revenue of $152M was $3M favorable to budget and $7M ahead of October, driven by stronger-than-expected advertising performance and subscription growth in the US segment. LuminaUS gross margin of 57.6% was in line with budget. LuminaUS operating income of $2.6M was $0.8M below budget, mainly from performance marketing overages in the US.
 
 **2. Key variances (three to five bullets)**
 
@@ -137,7 +137,7 @@ Three to five PowerPoint slides. Each slide has one message. No slide should req
 ### Standard slides
 
 **Slide 1 — Financial summary**
-One-page income statement: revenue, gross profit, operating income, net income. Actual vs. budget vs. prior period. Waterfall or simple table. Headline is the key takeaway (e.g., "November: $4M ahead of budget, margin in line").
+One-page income statement: revenue, gross profit, operating income, net income. Actual vs. budget vs. prior period. Waterfall or simple table. Headline is the key takeaway (e.g., "November: $3M ahead of budget, margin in line").
 
 **Slide 2 — Revenue bridge**
 Waterfall chart showing prior period → current period revenue movement by component (subscription, advertising, other, FX if applicable). One-sentence title stating the net direction.
