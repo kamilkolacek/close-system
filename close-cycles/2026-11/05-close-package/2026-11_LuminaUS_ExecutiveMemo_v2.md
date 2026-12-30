@@ -10,7 +10,7 @@
 
 ## 1. Period summary
 
-November revenue of $152.0M was $4.0M favorable to budget (+2.7%) and $5.3M ahead of October, driven by stronger-than-expected advertising performance in the US market and continued subscription growth. Gross margin of 69.7% was in line with budget. Operating income of $63.75M was $3.85M favorable to budget (+6.4%), as revenue outperformance and Engineering salaries running below plan more than offset the Performance Marketing overage. The close is clean — all five reconciliation exceptions were resolved during BD2–BD5 including the intercompany mismatch with LuminaEMEA, which was confirmed and posted by the EMEA controller on BD5.
+Consolidated November revenue of $152.0M was $3.0M favorable to budget (+2.0%) and $7.1M ahead of October, driven by stronger-than-expected advertising performance in the US market and continued subscription growth. LuminaUS gross margin of 57.6% was in line with budget (57.5%). LuminaUS operating income of $3.45M, after the $850K stale accrual reversal, was in line with budget ($3.4M), as revenue outperformance and Engineering salaries running below plan offset the Performance Marketing and CDN overages. The close is clean — all five reconciliation exceptions were resolved during BD2–BD5 including the intercompany mismatch with LuminaEMEA, which was confirmed and posted by the EMEA controller on BD5.
 
 ---
 

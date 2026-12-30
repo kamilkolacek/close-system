@@ -11,7 +11,7 @@
 
 | Test | Threshold | Accounts Flagged |
 |---|---|---|
-| MoM only | \|$\| > $250K AND \|%\| > 5% | 4 (Adv Rev US, Adv Rev APAC, Sales Commissions, FX) |
+| MoM only | \|$\| > $250K AND \|%\| > 5% | 4 (Adv Rev US, Adv Rev EMEA, Sales Commissions, FX) |
 | BvA only | \|$\| > $500K AND \|%\| > 5% | 0 |
 | Both MoM + BvA | Both conditions met on both tests | 3 (Mktg Performance, CDN, Adv Rev APAC) |
 | Anomaly flags | Beyond threshold — directionally surprising | 2 (Accrued Marketing BS, Adv APAC attribution) |
@@ -87,6 +87,16 @@ The MoM improvement is consistent with a strong November advertising environment
 
 ---
 
+#### 400200 · Advertising Revenue — LuminaEMEA · MoM only
+
+**Advertising Revenue - EMEA was $0.8M favorable vs. October (+10.8%).** BvA variance of $0.2M (+2.5%) is within threshold; BvA commentary is not required. The MoM change clears both the $250K and 5% tests (and the lower $100K LuminaEMEA override).
+
+The dataset has no advertiser-level detail for EMEA beyond Norrland Foods ($2.9M, current in AR aging), so the driver is not attributed.
+
+**Action:** FP&A to confirm the EMEA driver with the regional team. No corrective action expected for a favorable variance.
+
+---
+
 ### Operating Expenses (continued)
 
 ---
@@ -122,7 +132,6 @@ The following IS accounts were reviewed and are within materiality thresholds on
 | 400100 | Subscription Revenue (US) | $74.2M | +$1.7M | +2.3% | +$0.7M | +1.0% |
 | 400100 | Subscription Revenue (EMEA) | $22.8M | +$0.8M | +3.6% | +$0.7M | +3.2% |
 | 400100 | Subscription Revenue (APAC) | $9.0M | −$0.5M | −5.3% | +$0.2M | +2.3% |
-| 400200 | Advertising Revenue (EMEA) | $8.2M | +$0.2M | +2.5% | +$0.8M | +10.8% |
 | 500100 | Content Amortization | $32.5M | +$0.5M | +1.6% | +$0.7M | +2.2% |
 | 500300 | Royalties | $3.5M | $0 | — | +$0.1M | +2.9% |
 | 600200 | Marketing - Brand | $7.0M | $0 | — | +$0.2M | +2.9% |

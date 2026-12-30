@@ -83,6 +83,22 @@
     {
       "severity": "low",
       "category": "mom_variance",
+      "account": "400200",
+      "account_name": "Advertising Revenue - EMEA",
+      "entity": "LuminaEMEA",
+      "bva_amount_usd": 200000,
+      "bva_pct": 0.025,
+      "mom_amount_usd": 800000,
+      "mom_pct": 0.108,
+      "favorable": true,
+      "description": "EMEA Advertising Revenue $0.8M favorable MoM (+10.8%). BvA variance of $0.2M (+2.5%) within threshold \u2014 MoM flag only. Driver not attributed in the dataset.",
+      "proposed_action": "FP&A to confirm the EMEA driver with the regional team.",
+      "commentary_draft_available": true,
+      "commentary_final": false
+    },
+    {
+      "severity": "low",
+      "category": "mom_variance",
       "account": "600300",
       "account_name": "Sales Commissions",
       "entity": "LuminaUS",

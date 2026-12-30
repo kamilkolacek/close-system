@@ -4,7 +4,7 @@
 **Entity:** LuminaUS (with intercompany matching across LuminaEMEA and LuminaAPAC)
 **Prepared by:** Reconciliation Agent v0.1.0
 **Reviewer:** *pending Controller sign-off*
-**Status:** RECONCILED with exceptions — 8 proposed JEs require human approval before posting
+**Status:** RECONCILED with exceptions — 5 proposed JEs require human approval before posting
 
 ---
 
@@ -12,7 +12,7 @@
 
 Three reconciliation streams were completed: bank, intercompany, and accruals. AR/AP tie-out and prepaid amortization will follow on BD3 per the close calendar.
 
-The reconciliations identified **five exceptions**: one high-severity (intercompany mismatch), three medium-severity (outstanding check and unbooked bank-side items), and one medium-severity (stale prior-period accrual). All exceptions have proposed dispositions; total proposed JEs aggregate $8.45M, of which $7.96M is the intercompany correction and $850K is the stale accrual reversal.
+The reconciliations identified **five exceptions**: two high-severity (intercompany mismatch, outstanding check aged 67 days) and three medium-severity (two unbooked bank-side items, stale prior-period accrual). All exceptions have proposed dispositions; total proposed JEs aggregate $13.31M, of which $12.4M is the intercompany entry routed to LuminaEMEA and $850K is the stale accrual reversal.
 
 No item exceeds performance materiality of $9.0M. The intercompany mismatch ($12.4M) is large in absolute terms but represents a one-sided booking, not a misstatement — the underlying amount is supported, the issue is that LuminaEMEA has not yet booked its side. Recommended action is to coordinate with the LuminaEMEA controller to post the offsetting entry rather than adjust LuminaUS.
 
@@ -40,9 +40,9 @@ Detail workpaper: `2026-11_IC_Match_v1.xlsx` (referenced; this memo summarizes f
 
 Three entity pairs reviewed. Two pairs match cleanly. One pair flagged:
 
-**EX-004 [High] — LuminaUS / LuminaEMEA intercompany mismatch of $12,400,000.** LuminaUS GL account 130100 shows $12,400,000 receivable from LuminaEMEA. LuminaEMEA GL account 230100 shows zero payable to LuminaUS. Prior month (Oct-26) both sides showed $11,800,000 — the November $600,000 increase was booked on the US side only.
+**EX-004 [High] — LuminaUS / LuminaEMEA intercompany mismatch of $12,400,000.** LuminaUS GL account 130100 shows $12,400,000 receivable from LuminaEMEA. LuminaEMEA GL account 230100 shows zero payable to LuminaUS. Prior month (Oct-26) both sides showed $11,800,000. In November the US receivable rose $600,000 while the EMEA payable fell from $11,800,000 to zero.
 
-The most likely cause is a one-sided booking: LuminaUS recorded a service charge to LuminaEMEA in November that LuminaEMEA has not yet recognized. Confirmed by inspection of October-to-November activity: LuminaUS booked a $600,000 increase, LuminaEMEA booked no movement.
+Two things need explaining: LuminaUS booked a $600,000 November charge to LuminaEMEA that LuminaEMEA has not recognized, and LuminaEMEA's existing $11,800,000 payable was cleared or reversed during November with no matching entry on the US side. Inspection of October-to-November activity shows both movements; the cause of the EMEA-side clearing is not visible in the dataset.
 
 **Recommended action:** This is the LuminaEMEA controller's correction to post, not the LuminaUS Reconciliation Agent's. JE-PROP-004 (below) is drafted for the EMEA side and is tagged for routing by the Close Orchestrator to the EMEA close team. Do not post a US-side adjustment until EMEA confirms the missing entry and books its side.
 
@@ -64,7 +64,7 @@ This is a recurring control issue: stale accruals are the highest-frequency accr
 
 ## 5. Proposed adjusting journal entries
 
-All entries require human approval before posting. Five high-confidence entries; three are medium confidence and require additional confirmation.
+All entries require human approval before posting. Three are high confidence; two are medium confidence and require additional confirmation.
 
 | Ref | Description | DR | CR | Amount | Confidence |
 |---|---|---|---|---:|---|
@@ -74,7 +74,7 @@ All entries require human approval before posting. Five high-confidence entries;
 | JE-PROP-004 | LuminaEMEA: book intercompany payable to LuminaUS (routed to EMEA team) | 6xxxxx EMEA OpEx (TBD) | 230100 IC Payable - LuminaUS | $12,400,000 | Medium |
 | JE-PROP-005 | Reverse stale October marketing accrual | 210400 Accrued Marketing | 600100 Marketing - Performance | $850,000 | High |
 
-JE-PROP-004 requires the EMEA team to determine the correct expense account for the November charge. The Reconciliation Agent does not have visibility into the underlying EMEA cost categorization.
+JE-PROP-004 requires the EMEA team to determine the correct expense account for the $600,000 November charge and to confirm why the $11,800,000 October payable was cleared before re-establishing it. The Reconciliation Agent does not have visibility into the underlying EMEA cost categorization.
 
 ---
 

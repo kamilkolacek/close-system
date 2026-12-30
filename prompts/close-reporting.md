@@ -27,8 +27,8 @@ Write outputs to /close-cycles/2026-11/05-close-package/.
 
 ```
 Write the executive close memo for LuminaUS, November 2026. The period
-summary: revenue $152M (+$4M vs budget), gross margin 70% (in line),
-operating income $46M (+$2M vs budget). Key variances: Performance Marketing
+summary: consolidated revenue $152M (+$3M vs budget), LuminaUS gross
+margin 57.6% (in line), LuminaUS operating income $2.6M ($0.8M below budget). Key variances: Performance Marketing
 $3M unfavorable (Q4 campaign pull-forward, approved), CDN $0.8M unfavorable
 (elevated traffic from content launch), APAC Advertising $0.7M unfavorable
 (lower CPMs). Close exceptions: all resolved. Use the executive memo structure
@@ -61,7 +61,7 @@ bullet points of supporting content. Use the board snippet templates in
 the close-reporting skill.
 ```
 
-**What to verify:** Each slide has one clear message. No slide reproduces the full flux file or JE log. Financial summary slide has a single headline takeaway (e.g., "$4M ahead of budget, margin in line").
+**What to verify:** Each slide has one clear message. No slide reproduces the full flux file or JE log. Financial summary slide has a single headline takeaway (e.g., "$3M ahead of budget, margin in line").
 
 ---
 

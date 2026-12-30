@@ -194,8 +194,8 @@ Most client engagements reach a working pilot in **4–6 weeks**. Phase 1 runs o
 |---|---|---|
 | Reconciliation Agent | ✅ Built | v0.1.0 |
 | JE Reviewer Agent | 📋 Defined | — |
-| Flux & Variance Agent | 📋 Defined | — |
-| Close Reporting Agent | 📋 Defined | — |
+| Flux & Variance Agent | ✅ Built (Nov-26 reference outputs) | v0.1.0 |
+| Close Reporting Agent | ✅ Built (Nov-26 reference outputs) | v0.1.0 |
 | Close Orchestrator | 📋 Defined | — |
 | Reconciliation skill | ✅ Built | v0.1.0 |
 | Materiality thresholds skill | ✅ Built | v0.1.0 |

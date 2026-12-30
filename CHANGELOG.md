@@ -13,6 +13,9 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `media/Close System Step-by-Step Video.mp4`: 2-minute narrated, step-by-step video of one month-end close across the five agents (Kokoro voice, subtitles, quiet music bed), linked in the README beside the overview video
 - `media/Close System Overview Video.mp4`: 60-second overview video of the five agents on the synthetic November 2026 close, with a Media section in the README linking to it
 
+### Fixed
+- Figures that disagreed with the synthetic dataset: `config.py` materiality now matches `config/materiality.yaml` ($9M / $450K on ~$1.8B revenue); executive memos (md and docx) now show revenue +$3.0M (+2.0%) vs budget and +$7.1M vs October, with LuminaUS gross margin and operating income on the same basis as the KPI dashboard and board deck; KPI dashboard and deck cash budget $483.5M; reconciliation memo JE count, total and severity summary; flux file MoM count (seven) and the EMEA advertising line; dataset README notes ($45,000 check, $12.4M IC mismatch); README build table
+
 ---
 
 ## [0.3.0] — 2026-05-25

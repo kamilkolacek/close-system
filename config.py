@@ -8,13 +8,13 @@ To adapt for a different entity or policy update, modify this file only.
 """
 
 # ── Materiality ───────────────────────────────────────────────────────────────
-# Performance materiality: ~50bps of ~$800M estimated annual revenue.
-PERFORMANCE_MATERIALITY: int = 4_000_000
+# Performance materiality: ~50bps of ~$1.8B annual revenue (same as config/materiality.yaml).
+PERFORMANCE_MATERIALITY: int = 9_000_000
 
 # Trivial threshold: 5% of performance materiality.
 # Items below this are recorded in the workpaper but excluded from the
 # executive memo and the output envelope exceptions list.
-TRIVIAL_THRESHOLD: int = 200_000
+TRIVIAL_THRESHOLD: int = 450_000
 
 # Auto-investigate: flag regardless of age when amount exceeds this.
 AUTO_INVESTIGATE_THRESHOLD: int = 250_000
