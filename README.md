@@ -90,6 +90,12 @@ These are the artifacts a prospect downloads and compares to what their team pro
 
 ---
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from the synthetic November 2026 close, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page close dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint. Its README lists where the sample package and schedules disagree with the dataset.
+
+---
+
 ## Tech stack
 
 | Layer | Technology |

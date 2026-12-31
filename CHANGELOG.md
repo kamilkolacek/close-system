@@ -10,6 +10,7 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Added
+- `client docs/`: executive memo, controls and risk memo, board presentation, close dashboard, client pitch deck and overview guide (PDF, with Markdown and PowerPoint sources), recomputed from the synthetic dataset; README section linking to it
 - `media/Close System Step-by-Step Video.mp4`: 2-minute narrated, step-by-step video of one month-end close across the five agents (Kokoro voice, subtitles, quiet music bed), linked in the README beside the overview video
 - `media/Close System Overview Video.mp4`: 60-second overview video of the five agents on the synthetic November 2026 close, with a Media section in the README linking to it
 
